@@ -2690,6 +2690,9 @@
           else if (statusTarget === "history") setReportHistoryStatus(message, isError);
           else setRejectionStatus(message, isError);
         }
+
+
+        
         var result;
         try {
           result = await supabaseClient.auth.signOut();
